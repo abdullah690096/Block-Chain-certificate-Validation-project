@@ -2,6 +2,11 @@
 
 ## Introduction
 
+Student Names 
+Muhammad Abdullah s2024376030
+Muhammad Ali Awan s2024376028
+Laiba Asghar F2023376452
+
 This project provides a Blockchain based solution for generating and verifying digital certificates. The certificate information (uid, candidate_name, course_name, org_name, ipfs_hash) is stored on the blockchain. First, the certificate pdf is generated and stored onto IPFS using Pinata service. Then, the IPFS hash obtained is stored on the blockchain along with other information.
 
 The system comprises of 2 main entities:
